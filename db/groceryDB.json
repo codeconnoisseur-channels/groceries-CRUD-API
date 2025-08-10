@@ -1,0 +1,29 @@
+[
+  {
+    "id": "f900c387-aaad-4d34-94e4-c728ecaff7f7",
+    "storeName": "FreshMart",
+    "goods": "Rice",
+    "unitPrice": "1500.00",
+    "quantity": "5 bags",
+    "totalPrice": "7500.00",
+    "isAvailable": true
+  },
+  {
+    "id": "13a99492-55ce-47f5-8177-a0eb71addd24",
+    "storeName": "FreshMart",
+    "goods": "Beans",
+    "unitPrice": "2000.00",
+    "quantity": "3 bags",
+    "totalPrice": "6000.00",
+    "isAvailable": true
+  },
+  {
+    "id": "bc557293-4699-4de7-8f8d-145d6d3e5776",
+    "storeName": "FreshMart",
+    "goods": "Milk",
+    "unitPrice": "300.00",
+    "quantity": "5 sachet",
+    "totalPrice": "1500.00",
+    "isAvailable": true
+  }
+]
